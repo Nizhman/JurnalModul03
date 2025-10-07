@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\TamuController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\DataController;
 
@@ -20,3 +21,7 @@ Route::get('/', function () {
 
 Route::get('/form', [DataController::class, 'form']);
 Route::post('/proses', [DataController::class, 'proses']);
+
+
+Route::get('/data', [TamuController::class,'data']);
+Route::post('/daftar', [TamuController::class,'daftar']);
